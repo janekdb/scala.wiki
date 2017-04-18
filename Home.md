@@ -8,12 +8,13 @@
 * Have table rows
 * Have table columns
 * Have styled cell content
-* Have nested tables
+* Continues support for responsive layout
 
 ### Nice
 
 * Have row sorting
 * Have row filtering
+* Have nested tables
 
 ## Author Perspective
 
