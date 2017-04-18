@@ -8,12 +8,12 @@
 * Have table rows
 * Have table columns
 * Have styled cell content
+* Have nested tables
 
 ### Nice
 
-* Have sorting
-* Have filtering
-
+* Have row sorting
+* Have row filtering
 
 ## Author Perspective
 
@@ -23,3 +23,7 @@
 * Allow definitions to be broken over lines
 * Allow column alignment to be specified
 * Support existing Scaladoc markdown for styling
+
+### Nice
+
+* Support nested tables by referencing a table definition
