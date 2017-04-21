@@ -15,7 +15,7 @@
 * Have row sorting
 * Have row filtering
 * Have nested tables
-* Have Caption
+* Have caption
 * Have mergeable cells
 
 ## Author Perspective
