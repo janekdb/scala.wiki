@@ -10,7 +10,7 @@
 * Have styled cell content
 * Continue support for responsive layout
 
-### Nice
+### Nice To
 
 * Have row sorting
 * Have row filtering
