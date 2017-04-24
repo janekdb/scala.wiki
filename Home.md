@@ -16,7 +16,6 @@
 * Have row filtering
 * Have nested tables
 * Have caption
-* Have mergeable cells
 
 ## Author Perspective
 
@@ -27,6 +26,7 @@
 * Allow column alignment to be specified
 * Support existing Scaladoc markdown for styling
 
-### Nice
+### Nice To
 
+* Have mergeable cells
 * Support nested tables by referencing a table definition
