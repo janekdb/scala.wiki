@@ -8,7 +8,7 @@
 * Have table rows
 * Have table columns
 * Have styled cell content
-* Continues support for responsive layout
+* Continue support for responsive layout
 
 ### Nice
 
