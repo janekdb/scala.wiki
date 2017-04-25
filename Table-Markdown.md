@@ -2,9 +2,9 @@
 
 https://help.github.com/articles/organizing-information-with-tables/
 
-| Structure Definition |
-| --- |
-| Pipes and hyphens |
+| Structure Definition | Column Alignment |
+| --- | --- |
+| Pipes and hyphens | Mnemonic colons and hyphens |
 
 ## Jira
 
