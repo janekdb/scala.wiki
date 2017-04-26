@@ -22,4 +22,8 @@ https://confluence.atlassian.com/doc/confluence-wiki-markup-251003035.html#Confl
 
 Easy to use. Supports header cells in rows or columns. Has a second type of table definition using {section} and {column} tags which is more like markup than markdown.
 
-## Jekyll
+## Kramdown
+
+https://kramdown.gettalong.org/syntax.html#tables
+
+TODO
