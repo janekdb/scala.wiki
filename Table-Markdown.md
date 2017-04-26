@@ -10,6 +10,16 @@ https://help.github.com/articles/organizing-information-with-tables/
 
 Can be difficult to get table structure correct at first requiring iteration which will not work well with a lengthy Scaladoc creation cycle.
 
-## Jira
+## Confluence
+
+https://confluence.atlassian.com/doc/confluence-wiki-markup-251003035.html#ConfluenceWikiMarkup-Tables
+
+| Structure Definition | Column Alignment |
+| --- | --- |
+| Pipes and double pipe| n/a |
+
+### Comments
+
+Easy to use. Supports header cells in rows or columns. Has a second type of table definition using {section} and {column} tags which is more like markup than markdown.
 
 ## Jekyll
