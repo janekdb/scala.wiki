@@ -29,3 +29,14 @@ https://kramdown.gettalong.org/syntax.html#tables
 | Structure Definition | Column Alignment | Header Definition
 | --- | --- |
 | Pipes, hyphens, pluses and equals | Mnemonic colons and hyphens | Extra Markdown Line
+
+### Comments
+
+Also supports footers
+
+## Redcarpet
+
+TODO: Find out what redcarpet parses
+
+| Structure Definition | Column Alignment | Header Definition
+| --- | --- |
