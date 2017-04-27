@@ -26,4 +26,6 @@ Easy to use. Supports header cells in rows or columns. Has a second type of tabl
 
 https://kramdown.gettalong.org/syntax.html#tables
 
-TODO
+| Structure Definition | Column Alignment |
+| --- | --- |
+| Pipes, hyphens, pluses and equals | Mnemonic colons and hyphens |
