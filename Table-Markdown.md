@@ -2,9 +2,9 @@
 
 https://help.github.com/articles/organizing-information-with-tables/
 
-| Structure Definition | Column Alignment |
+| Structure Definition | Column Alignment | Header Definition
 | --- | --- |
-| Pipes and hyphens | Mnemonic colons and hyphens |
+| Pipes and hyphens | Mnemonic colons and hyphens | Extra Markdown Line
 
 ### Comments
 
@@ -14,9 +14,9 @@ Can be difficult to get table structure correct at first requiring iteration whi
 
 https://confluence.atlassian.com/doc/confluence-wiki-markup-251003035.html#ConfluenceWikiMarkup-Tables
 
-| Structure Definition | Column Alignment |
+| Structure Definition | Column Alignment | Header Definition
 | --- | --- |
-| Pipes and double pipe| n/a |
+| Pipes and double pipe| n/a | Inline double pip
 
 ### Comments
 
@@ -26,6 +26,6 @@ Easy to use. Supports header cells in rows or columns. Has a second type of tabl
 
 https://kramdown.gettalong.org/syntax.html#tables
 
-| Structure Definition | Column Alignment |
+| Structure Definition | Column Alignment | Header Definition
 | --- | --- |
-| Pipes, hyphens, pluses and equals | Mnemonic colons and hyphens |
+| Pipes, hyphens, pluses and equals | Mnemonic colons and hyphens | Extra Markdown Line
