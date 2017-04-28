@@ -10,12 +10,14 @@ https://help.github.com/articles/organizing-information-with-tables/
 
 Can be difficult to get table structure correct at first requiring iteration which will not work well with a lengthy Scaladoc creation cycle.
 
+Requires the line after the opening line to synchronized in terms of the number of cells. Failure to do so results in a failure to style the table. This non-local consistency requirement has the potential to inflate the edit-build-review cycle or, worse, result in silent non-rendering left for the user to encounter.
+
 ## Confluence
 
 https://confluence.atlassian.com/doc/confluence-wiki-markup-251003035.html#ConfluenceWikiMarkup-Tables
 
 | Structure Definition | Column Alignment | Header Definition |
-| --- | --- |
+| --- | --- | --- |
 | Pipes and double pipe| n/a | Inline double pip |
 
 ### Comments
@@ -27,7 +29,7 @@ Easy to use. Supports header cells in rows or columns. Has a second type of tabl
 https://kramdown.gettalong.org/syntax.html#tables
 
 | Structure Definition | Column Alignment | Header Definition |
-| --- | --- |
+| --- | --- | --- |
 | Pipes, hyphens, pluses and equals | Mnemonic colons and hyphens | Extra Markdown Line |
 
 ### Comments
@@ -39,4 +41,4 @@ Also supports footers
 TODO: Find out what redcarpet parses
 
 | Structure Definition | Column Alignment | Header Definition |
-| --- | --- |
+| --- | --- | --- |
