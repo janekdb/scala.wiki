@@ -3,7 +3,7 @@
 https://help.github.com/articles/organizing-information-with-tables/
 
 | Structure Definition | Column Alignment | Header Definition |
-| --- | --- |
+| --- | --- | --- |
 | Pipes and hyphens | Mnemonic colons and hyphens | Extra Markdown Line |
 
 ### Comments
