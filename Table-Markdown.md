@@ -42,3 +42,9 @@ TODO: Find out what redcarpet parses
 
 | Structure Definition | Column Alignment | Header Definition |
 | --- | --- | --- |
+
+## Pandoc
+
+Four styles of table definition: http://pandoc.org/MANUAL.html#tables
+
+TODO: Review each style
