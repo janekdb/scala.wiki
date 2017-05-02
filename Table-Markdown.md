@@ -48,3 +48,9 @@ TODO: Find out what redcarpet parses
 Four styles of table definition: http://pandoc.org/MANUAL.html#tables
 
 TODO: Review each style
+
+## Creole
+
+http://www.wikicreole.org/wiki/Tables
+
+TODO: Review
