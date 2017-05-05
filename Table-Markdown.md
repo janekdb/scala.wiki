@@ -57,6 +57,7 @@ TODO: Review
 
 ## MediaWiki
 
+https://www.mediawiki.org/wiki/Help:Tables
 http://www.tablesgenerator.com/mediawiki_tables
 
 TODO: Review
@@ -65,3 +66,7 @@ TODO: Look up MediaWiki specification.
 ### Comments
 
 Has a low maintenance vertical layout. The use of a delimited vertical block would make parsing less complex than a pipes format.
+
+This is a very attractive option.
+
+MediaWiki markdown for text styling and headers appears on brief inspection to be the same as Scaladoc. It's likely Scaladoc markdown originates from MediaWiki. Certainly Scaladoc markdown is sometimes called wiki markdown.
