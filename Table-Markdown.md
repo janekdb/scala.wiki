@@ -1,3 +1,5 @@
+# Survey of Candidate Markdown to use for Scaladoc Tables
+
 ## GitHub
 
 https://help.github.com/articles/organizing-information-with-tables/
