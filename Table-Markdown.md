@@ -49,7 +49,15 @@ TODO: Find out what redcarpet parses
 
 Four styles of table definition: http://pandoc.org/MANUAL.html#tables
 
-TODO: Review each style
+| Type | Description |
+| --- | --- |
+| simple_tables | Column membership is based on lining up the source text. |
+| multiline_tables | As simple_tables but allowing multiline cell content by wrapping to imaginary cell edges. |
+| grid_tables | Full definition of cell edges using hyphens, pipes and equals signs. |
+| pipe_tables | PHP Markdown Extra Tables, essentially pipes and hyphens without restrictions to requiring a fixed width layout.|
+
+### Comments
+Heavy on either alignment via whitespace management or full depiction of table cell edges with text.
 
 ## Creole
 
