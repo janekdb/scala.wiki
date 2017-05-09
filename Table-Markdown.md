@@ -80,3 +80,5 @@ Has a low maintenance vertical layout. The use of a delimited vertical block wou
 This is a very attractive option.
 
 MediaWiki markdown for text styling and headers appears on brief inspection to be the same as Scaladoc. It's likely Scaladoc markdown originates from MediaWiki. Certainly Scaladoc markdown is sometimes called wiki markdown.
+
+The layout disconnect between the definition and rendering makes reading the table in the source code awkward, however so does the use of @define macros and @usecase to a lesser extent.
