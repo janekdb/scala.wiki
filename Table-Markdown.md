@@ -1,5 +1,7 @@
 # Survey of Candidate Markdown to use for Scaladoc Tables
 
+https://en.wikipedia.org/wiki/Lightweight_markup_language
+
 ## GitHub
 
 https://help.github.com/articles/organizing-information-with-tables/
