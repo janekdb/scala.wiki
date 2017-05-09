@@ -1,7 +1,8 @@
 # Survey of Candidate Markdown to use for Scaladoc Tables
 
 1. Review table syntax of all LMLs on: https://en.wikipedia.org/wiki/Lightweight_markup_language
-1. Explore options to make MediaWiki vertical syntax optionally extend horizontally to support source code documentation reading
+1. DONE: Explore options to make MediaWiki vertical syntax optionally extend horizontally to support source code documentation reading
+  1. MediaWiki support cell definition in the same line by using || separators
 
 ## GitHub
 
@@ -84,4 +85,4 @@ This is a very attractive option.
 
 MediaWiki markdown for text styling and headers appears on brief inspection to be the same as Scaladoc. It's likely Scaladoc markdown originates from MediaWiki. Certainly Scaladoc markdown is sometimes called wiki markdown.
 
-The layout disconnect between the definition and rendering makes reading the table in the source code awkward, however so does the use of @define macros and @usecase to a lesser extent.
+The layout disconnect between the definition and rendering makes reading the table in the source code awkward, however so does the use of @define macros and @usecase to a lesser extent. However MediaWiki allows same line definition of cells using || as a separator so MediaWiki supports both definition modes (vertical and planar).
