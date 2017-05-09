@@ -1,6 +1,7 @@
 # Survey of Candidate Markdown to use for Scaladoc Tables
 
-https://en.wikipedia.org/wiki/Lightweight_markup_language
+ [ ] Review table syntax of all LMLs on: https://en.wikipedia.org/wiki/Lightweight_markup_language
+ [ ] Explore options to make MediaWiki vertical syntax optionally extend horizontally to support source code documentation reading
 
 ## GitHub
 
