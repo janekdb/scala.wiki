@@ -76,6 +76,7 @@ http://www.tablesgenerator.com/mediawiki_tables
 
 TODO: Review
 TODO: Look up MediaWiki specification.
+TODO: How to span columns
 
 ### Comments
 
@@ -86,3 +87,11 @@ This is a very attractive option.
 MediaWiki markdown for text styling and headers appears on brief inspection to be the same as Scaladoc. It's likely Scaladoc markdown originates from MediaWiki. Certainly Scaladoc markdown is sometimes called wiki markdown.
 
 The layout disconnect between the definition and rendering makes reading the table in the source code awkward, however so does the use of @define macros and @usecase to a lesser extent. However MediaWiki allows same line definition of cells using || as a separator so MediaWiki supports both definition modes (vertical and planar).
+
+## PmWiki
+
+http://www.pmwiki.org/wiki/PmWiki/Tables
+
+### Comments
+
+Has compact syntax for spanning columns using an empty cell
