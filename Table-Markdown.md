@@ -72,6 +72,7 @@ TODO: Review
 ## MediaWiki
 
 https://www.mediawiki.org/wiki/Help:Tables
+
 http://www.tablesgenerator.com/mediawiki_tables
 
 TODO: Review
