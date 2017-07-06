@@ -81,9 +81,11 @@ TODO: How to span columns
 
 ### Comments
 
+> **Selected**
+
 Has a low maintenance vertical layout. The use of a delimited vertical block would make parsing less complex than a pipes format.
 
-This is a very attractive option.
+This is a very attractive option. MediaWiki appears to be the progenitor of the markdown style used in Scaladoc. This is also hinted at by the name of the parser: WikiParser.
 
 MediaWiki markdown for text styling and headers appears on brief inspection to be the same as Scaladoc. It's likely Scaladoc markdown originates from MediaWiki. Certainly Scaladoc markdown is sometimes called wiki markdown.
 
